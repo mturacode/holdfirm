@@ -1,0 +1,15 @@
+{
+  "name": "holdfirm",
+  "description": "Rehearse the talk you keep putting off, and see where you gave ground. The other side has a real limit, sealed before you start.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "holdfirm",
+      "source": "./",
+      "description": "Rehearse the talk you keep putting off, and see where you gave ground. The other side has a real limit, sealed before you start."
+    }
+  ]
+}

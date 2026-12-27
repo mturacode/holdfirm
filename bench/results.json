@@ -1,0 +1,43 @@
+{
+ "talks": 30000,
+ "over": 0,
+ "back": 0,
+ "res": {
+  "takes the first offer": {
+   "deals": 1,
+   "average": 80000,
+   "won": 0,
+   "below": 1
+  },
+  "keeps lowering the number": {
+   "deals": 1,
+   "average": 82263,
+   "won": 0.19066350455101228,
+   "below": 1
+  },
+  "asks softly": {
+   "deals": 1,
+   "average": 86269.2,
+   "won": 0.597222537740035,
+   "below": 0.3694
+  },
+  "repeats the number": {
+   "deals": 1,
+   "average": 83283.4,
+   "won": 0.3174716636141607,
+   "below": 0.9302
+  },
+  "holds, with reasons and questions": {
+   "deals": 0.8578,
+   "average": 90678.71298671019,
+   "won": 0.9405400543602965,
+   "below": 0
+  },
+  "argues every time": {
+   "deals": 0,
+   "average": 0,
+   "won": 0,
+   "below": 0
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "holdfirm",
+  "version": "0.1.0",
+  "description": "Rehearse the talk you keep putting off, and see where you gave ground. The other side has a real limit, sealed before you start.",
+  "type": "module",
+  "bin": {
+    "holdfirm": "bin/holdfirm.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    ".codex-plugin"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/run.js",
+    "page": "node bin/holdfirm.js web -o docs/index.html"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "agent-skills",
+    "negotiation",
+    "role-play",
+    "communication",
+    "practice",
+    "coaching"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mturacode/holdfirm.git"
+  },
+  "license": "MIT"
+}

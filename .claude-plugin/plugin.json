@@ -1,0 +1,19 @@
+{
+  "name": "holdfirm",
+  "version": "0.1.0",
+  "description": "Rehearse the talk you keep putting off, and see where you gave ground. The other side has a real limit, sealed before you start.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/holdfirm",
+  "repository": "https://github.com/mturacode/holdfirm",
+  "license": "MIT",
+  "keywords": [
+    "negotiation",
+    "role-play",
+    "communication",
+    "practice",
+    "coaching"
+  ]
+}
